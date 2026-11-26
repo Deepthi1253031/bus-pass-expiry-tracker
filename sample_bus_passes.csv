@@ -1,0 +1,4 @@
+pass_id,holder_name,route,category,issue_date,expiry_date,fare,phone,notes
+BP001,Aarav Kumar,Route 12,Student,2026-09-26,2027-01-09,450,9000000001,Demo record
+BP002,Ananya Rao,Route 7,Monthly,2026-10-31,2026-11-29,600,9000000002,Expires soon
+BP003,Rohan Das,Route 24,Quarterly,2026-08-17,2026-11-23,1200,9000000003,Expired demo record

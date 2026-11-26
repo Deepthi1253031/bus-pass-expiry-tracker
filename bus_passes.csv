@@ -1,0 +1,11 @@
+pass_id,holder_name,route,category,issue_date,expiry_date,fare,phone,notes
+BP001,Anjali Sharma,Route 12,Student,2026-10-01,2026-12-31,350.0,9876543210,"College student, morning shift"
+BP002,Ravi Kumar,Route 7,Monthly,2026-11-01,2026-11-30,500.0,9123456780,Office commuter
+BP003,Meena Pillai,Route 24,Senior Citizen,2026-09-01,2026-11-28,150.0,9988776655,"Concession pass, needs renewal soon"
+BP004,Suresh Babu,Route 5,Quarterly,2026-09-01,2026-11-26,1200.0,9000112233,Expired - renewal pending
+BP005,Priya Nair,Route 18,Student,2026-11-01,2027-01-31,300.0,8765432109,Engineering student
+BP006,Deepak Verma,Route 3,Monthly,2026-11-01,2026-11-30,480.0,7654321098,
+BP007,Lakshmi Devi,Route 9,Senior Citizen,2026-10-15,2026-12-15,120.0,9345678901,Pensioner
+BP008,Arjun Reddy,Route 15,Quarterly,2026-08-01,2026-10-31,1100.0,9211003344,"Pass expired, follow up needed"
+BP009,Fatima Begum,Route 22,Monthly,2026-11-15,2026-12-01,500.0,8899001122,Expiring very soon
+BP010,Karthik Iyer,Route 7,Student,2026-11-10,2027-02-10,320.0,9500667788,Medical student

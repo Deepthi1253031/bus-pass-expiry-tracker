@@ -1,0 +1,112 @@
+[
+  {
+    "pass_id": "BP001",
+    "holder_name": "Anjali Sharma",
+    "route": "Route 12",
+    "category": "Student",
+    "issue_date": "2026-10-01",
+    "expiry_date": "2026-12-31",
+    "fare": 350.0,
+    "phone": "9876543210",
+    "notes": "College student, morning shift"
+  },
+  {
+    "pass_id": "BP002",
+    "holder_name": "Ravi Kumar",
+    "route": "Route 7",
+    "category": "Monthly",
+    "issue_date": "2026-11-01",
+    "expiry_date": "2026-11-30",
+    "fare": 500.0,
+    "phone": "9123456780",
+    "notes": "Office commuter"
+  },
+  {
+    "pass_id": "BP003",
+    "holder_name": "Meena Pillai",
+    "route": "Route 24",
+    "category": "Senior Citizen",
+    "issue_date": "2026-09-01",
+    "expiry_date": "2026-11-28",
+    "fare": 150.0,
+    "phone": "9988776655",
+    "notes": "Concession pass, needs renewal soon"
+  },
+  {
+    "pass_id": "BP004",
+    "holder_name": "Suresh Babu",
+    "route": "Route 5",
+    "category": "Quarterly",
+    "issue_date": "2026-09-01",
+    "expiry_date": "2026-11-26",
+    "fare": 1200.0,
+    "phone": "9000112233",
+    "notes": "Expired - renewal pending"
+  },
+  {
+    "pass_id": "BP005",
+    "holder_name": "Priya Nair",
+    "route": "Route 18",
+    "category": "Student",
+    "issue_date": "2026-11-01",
+    "expiry_date": "2027-01-31",
+    "fare": 300.0,
+    "phone": "8765432109",
+    "notes": "Engineering student"
+  },
+  {
+    "pass_id": "BP006",
+    "holder_name": "Deepak Verma",
+    "route": "Route 3",
+    "category": "Monthly",
+    "issue_date": "2026-11-01",
+    "expiry_date": "2026-11-30",
+    "fare": 480.0,
+    "phone": "7654321098",
+    "notes": ""
+  },
+  {
+    "pass_id": "BP007",
+    "holder_name": "Lakshmi Devi",
+    "route": "Route 9",
+    "category": "Senior Citizen",
+    "issue_date": "2026-10-15",
+    "expiry_date": "2026-12-15",
+    "fare": 120.0,
+    "phone": "9345678901",
+    "notes": "Pensioner"
+  },
+  {
+    "pass_id": "BP008",
+    "holder_name": "Arjun Reddy",
+    "route": "Route 15",
+    "category": "Quarterly",
+    "issue_date": "2026-08-01",
+    "expiry_date": "2026-10-31",
+    "fare": 1100.0,
+    "phone": "9211003344",
+    "notes": "Pass expired, follow up needed"
+  },
+  {
+    "pass_id": "BP009",
+    "holder_name": "Fatima Begum",
+    "route": "Route 22",
+    "category": "Monthly",
+    "issue_date": "2026-11-15",
+    "expiry_date": "2026-12-01",
+    "fare": 500.0,
+    "phone": "8899001122",
+    "notes": "Expiring very soon"
+  },
+  {
+    "pass_id": "BP010",
+    "holder_name": "Karthik Iyer",
+    "route": "Route 7",
+    "category": "Student",
+    "issue_date": "2026-11-10",
+    "expiry_date": "2027-02-10",
+    "fare": 320.0,
+    "phone": "9500667788",
+    "notes": "Medical student"
+  }
+]
